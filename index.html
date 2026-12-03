@@ -316,7 +316,61 @@
                         </p>
                     </div>
 
-                    <div class="product-grid">
+                    <div class="catalog-toolbar">
+                        <div class="catalog-search">
+                            <label for="product-search">Search products</label>
+                            <input
+                                type="search"
+                                id="product-search"
+                                placeholder="Search by product name..."
+                            />
+                        </div>
+
+                        <div class="catalog-filter">
+                            <label for="category-filter">Category</label>
+                            <select id="category-filter">
+                                <option value="all">All categories</option>
+                                <option value="Home objects">
+                                    Home objects
+                                </option>
+                                <option value="Accessories">Accessories</option>
+                                <option value="Workspace">Workspace</option>
+                                <option value="Everyday carry">
+                                    Everyday carry
+                                </option>
+                            </select>
+                        </div>
+                        <div class="catalog-sort">
+                            <label for="sort-filter">Sort by</label>
+                            <select id="sort-filter">
+                                <option value="default">Featured</option>
+                                <option value="price-asc">
+                                    Price: Low to High
+                                </option>
+                                <option value="price-desc">
+                                    Price: High to Low
+                                </option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="catalog-status-row">
+                        <p
+                            class="catalog-results"
+                            id="catalog-results"
+                            aria-live="polite"
+                        ></p>
+
+                        <button
+                            type="button"
+                            id="clear-filters"
+                            class="clear-filters-button"
+                        >
+                            Clear filters
+                        </button>
+                    </div>
+
+                    <div class="product-grid" id="product-grid">
                         <article class="product-card">
                             <div class="product-image-wrap">
                                 <span class="product-tag">BESTSELLER</span>
