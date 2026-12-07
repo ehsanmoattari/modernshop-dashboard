@@ -1,0 +1,111 @@
+.clear-filters-button {
+    border: none;
+    background: transparent;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+    padding: 8px 0;
+    font-size: 0.82rem;
+    margin-bottom: 20px;
+}
+
+.clear-filters-button:hover {
+    opacity: 0.7;
+}
+
+.product-grid.is-empty {
+    min-height: 80px;
+}
+
+.catalog-toolbar {
+    display: grid;
+    grid-template-columns:
+        minmax(220px, 1.5fr)
+        minmax(160px, 1fr)
+        minmax(170px, 1fr);
+    gap: 20px;
+    align-items: end;
+    margin-bottom: 12px;
+    margin-top: 28px;
+}
+
+.catalog-search,
+.catalog-filter,
+.catalog-sort {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.catalog-toolbar label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #555;
+}
+
+.catalog-toolbar input,
+.catalog-toolbar select {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 14px;
+    border: 1px solid #deded9;
+    border-radius: 8px;
+    background: #fff;
+    color: #252525;
+    font: inherit;
+    font-size: 0.88rem;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.catalog-toolbar input:focus,
+.catalog-toolbar select:focus {
+    border-color: #777;
+    box-shadow: 0 0 0 3px rgb(0 0 0 / 6%);
+}
+
+.catalog-results {
+    margin: 18px 0 22px;
+    color: #777;
+    font-size: 0.82rem;
+}
+
+.catalog-status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin: 18px 0 22px;
+}
+
+.catalog-status-row .catalog-results {
+    margin: 0;
+}
+
+.catalog-status-row .clear-filters-button {
+    flex-shrink: 0;
+}
+
+@media (max-width: 680px) {
+    .catalog-toolbar {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 20px;
+    }
+
+    .catalog-toolbar input,
+    .catalog-toolbar select {
+        min-height: 46px;
+    }
+
+    .catalog-results {
+        margin: 16px 0;
+    }
+
+    .catalog-status-row {
+        margin: 16px 0;
+    }
+}

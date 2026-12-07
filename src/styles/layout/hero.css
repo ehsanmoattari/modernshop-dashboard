@@ -1,0 +1,342 @@
+.hero-section {
+    width: min(100% - 48px, 1240px);
+    min-height: 590px;
+    margin: 0 auto;
+    padding: 68px 0 54px;
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: center;
+    gap: clamp(44px, 7vw, 100px);
+}
+
+.hero-copy {
+    padding: 18px 0 28px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0 0 25px;
+    color: #6878ca;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.eyebrow-line {
+    width: 27px;
+    height: 1px;
+    background: #8796e2;
+}
+
+.hero-copy h1 {
+    max-width: 570px;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(3.25rem, 5.5vw, 5.35rem);
+    font-weight: 600;
+    letter-spacing: -0.075em;
+    line-height: 1.08;
+}
+
+.hero-copy h1 span {
+    color: var(--color-primary);
+}
+
+.hero-description {
+    max-width: 430px;
+    margin: 25px 0 0;
+    color: var(--color-muted);
+    font-size: 0.98rem;
+    line-height: 1.85;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 27px;
+    margin-top: 34px;
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 58px;
+    color: #8a92a2;
+    font-size: 0.72rem;
+}
+
+.note-stars {
+    color: #e2b66d;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+}
+
+.hero-visual {
+    position: relative;
+    min-height: 455px;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+}
+
+.hero-visual::before {
+    position: absolute;
+    z-index: -2;
+    inset: 22px 18px 10px 36px;
+    border-radius: 48% 48% 12px 12px;
+    background: linear-gradient(145deg, #f1f3fb 0%, #e8ebf5 52%, #f4eee8 100%);
+    content: "";
+}
+
+.visual-shape {
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgb(255 255 255 / 75%);
+    border-radius: 50%;
+}
+
+.visual-shape-one {
+    width: 340px;
+    height: 340px;
+    top: 50px;
+    right: 55px;
+}
+
+.visual-shape-two {
+    width: 405px;
+    height: 405px;
+    top: 18px;
+    right: 22px;
+}
+
+.hero-image {
+    width: min(75%, 430px);
+    height: 360px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 46% 46% 10px 10px;
+    box-shadow: 0 24px 60px rgb(45 53 78 / 13%);
+}
+
+.floating-note {
+    position: absolute;
+    right: -5px;
+    bottom: 45px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border: 1px solid rgb(255 255 255 / 90%);
+    border-radius: 10px;
+    background: rgb(255 255 255 / 94%);
+    box-shadow: var(--shadow-floating);
+    backdrop-filter: blur(12px);
+}
+
+.floating-note-icon {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eef0ff;
+    color: #647ceb;
+    font-size: 1.1rem;
+}
+
+.floating-note strong,
+.floating-note small {
+    display: block;
+}
+
+.floating-note strong {
+    color: var(--color-ink);
+    font-size: 0.72rem;
+}
+
+.floating-note small {
+    margin-top: 3px;
+    color: #9299a8;
+    font-size: 0.65rem;
+}
+
+.visual-index {
+    position: absolute;
+    bottom: 17px;
+    left: 35px;
+    color: #8c94a5;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+}
+
+.hero-bottom {
+    width: min(100% - 48px, 1240px);
+    min-height: 70px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(28px, 7vw, 90px);
+    border-top: 1px solid var(--color-line);
+    color: #8991a0;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.hero-bottom > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.highlight-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #9aa8ef;
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        min-height: auto;
+        gap: 35px;
+        padding-top: 55px;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.9rem, 6.5vw, 4.3rem);
+    }
+
+    .hero-visual {
+        min-height: 390px;
+    }
+
+    .hero-image {
+        height: 310px;
+    }
+
+    .visual-shape-one {
+        width: 280px;
+        height: 280px;
+    }
+
+    .visual-shape-two {
+        width: 330px;
+        height: 330px;
+    }
+
+    .floating-note {
+        right: -12px;
+        bottom: 28px;
+    }
+}
+
+@media (max-width: 680px) {
+    .hero-section {
+        width: min(100% - 40px, 520px);
+        padding: 53px 0 35px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-copy {
+        padding: 0;
+    }
+
+    .eyebrow {
+        margin-bottom: 19px;
+        font-size: 0.62rem;
+    }
+
+    .hero-copy h1 {
+        max-width: 470px;
+        font-size: clamp(3.1rem, 12vw, 4.4rem);
+    }
+
+    .hero-description {
+        max-width: 440px;
+        margin-top: 18px;
+        font-size: 0.9rem;
+    }
+
+    .hero-actions {
+        gap: 19px;
+        margin-top: 25px;
+    }
+
+    .hero-note {
+        margin-top: 28px;
+        font-size: 0.67rem;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+        margin-top: 5px;
+    }
+
+    .hero-visual::before {
+        inset: 15px 12px 10px;
+    }
+
+    .hero-image {
+        width: 73%;
+        height: 285px;
+    }
+
+    .visual-shape-one {
+        width: 250px;
+        height: 250px;
+        top: 43px;
+        right: 50px;
+    }
+
+    .visual-shape-two {
+        width: 295px;
+        height: 295px;
+        top: 20px;
+        right: 28px;
+    }
+
+    .floating-note {
+        right: -3px;
+        bottom: 28px;
+        padding: 11px 13px;
+    }
+
+    .floating-note-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .visual-index {
+        left: 14px;
+        bottom: 13px;
+    }
+
+    .hero-bottom {
+        width: min(100% - 40px, 520px);
+        min-height: 62px;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 0.58rem;
+    }
+
+    .hero-bottom > span {
+        gap: 6px;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero-bottom {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 14px 0;
+    }
+}

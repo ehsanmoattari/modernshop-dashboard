@@ -1,0 +1,101 @@
+.button {
+    min-height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    padding: 0 22px;
+    border-radius: 7px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    transition:
+        transform 180ms ease,
+        background 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.button-primary {
+    background: var(--color-primary);
+    color: #fff;
+    box-shadow: 0 8px 20px rgb(100 124 235 / 18%);
+}
+
+.button-primary:hover {
+    transform: translateY(-2px);
+    background: var(--color-primary-hover);
+    box-shadow: 0 11px 24px rgb(100 124 235 / 25%);
+}
+
+.button svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.text-link {
+    color: #606a7d;
+    font-size: 0.79rem;
+    font-weight: 700;
+    transition: color 180ms ease;
+}
+
+.text-link:hover {
+    color: var(--color-primary);
+}
+
+.add-to-bag-button {
+    width: 100%;
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 13px;
+    border: 1px solid var(--color-line-strong);
+    border-radius: 5px;
+    background: transparent;
+    color: var(--color-text);
+    font: inherit;
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease;
+}
+
+.add-to-bag-button span {
+    font-size: 1.05rem;
+    font-weight: 400;
+}
+
+.add-to-bag-button:hover {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: #fff;
+}
+
+.add-to-bag-button:disabled {
+    border-color: #dce8df;
+    background: var(--color-success-soft);
+    color: var(--color-success);
+    cursor: default;
+}
+
+@media (max-width: 680px) {
+    .button {
+        min-height: 49px;
+        padding: 0 17px;
+        font-size: 0.74rem;
+    }
+
+    .add-to-bag-button {
+        min-height: 40px;
+        padding: 0 10px;
+        font-size: 0.65rem;
+    }
+}
