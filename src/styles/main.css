@@ -1,49 +1,9 @@
-:root {
-    color-scheme: light;
-    font-family:
-        "DM Sans",
-        ui-sans-serif,
-        system-ui,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        sans-serif;
-    color: #202638;
-    background: #fbfcfe;
-    font-synthesis: none;
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased;
-    --color-primary: #647ceb;
-    --color-ink: #202638;
-    --color-muted: #778094;
-    --color-line: #e9ecf2;
-    --font-display: "Manrope", "DM Sans", sans-serif;
-}
+@import "./base/tokens.css";
+@import "./base/reset.css";
+@import "./base/typography.css";
+@import "./base/global.css";
+@import "./base/accessibility.css";
 
-* {
-    box-sizing: border-box;
-}
-
-html {
-    min-width: 320px;
-    scroll-behavior: smooth;
-}
-
-body {
-    min-width: 320px;
-    min-height: 100vh;
-    margin: 0;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-button,
-a {
-    -webkit-tap-highlight-color: transparent;
-}
 
 .announcement-bar {
     min-height: 34px;
@@ -962,15 +922,6 @@ a {
 
     .product-image-wrap {
         aspect-ratio: 1.05;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
     }
 }
 
