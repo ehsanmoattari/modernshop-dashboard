@@ -1,71 +1,284 @@
 :root {
-    /* Colors */
+    /* ========================================
+        COLORS
+    ======================================== */
+
+    /* Brand */
     --color-primary: #647ceb;
     --color-primary-hover: #536bdc;
     --color-primary-soft: #edf0ff;
     --color-primary-tint: #b9c5ff;
+    --color-primary-muted: #6878ca;
+    --color-primary-dark: #596fd5;
 
+    /* Text */
     --color-ink: #202638;
     --color-text: #424d62;
+    --color-text-soft: #535d70;
     --color-muted: #778094;
     --color-muted-light: #9299a8;
+    --color-text-on-dark: #aab1c1;
+    --color-nav-muted: #747d90;
+    --color-category-text: #5d6bc0;
+    --color-footer-muted: #929bad;
 
+    /* Surfaces */
     --color-background: #fbfcfe;
     --color-surface: #ffffff;
     --color-surface-soft: #f3f5fa;
+    --color-surface-muted: #e8eaf0;
+    --color-surface-overlay: #e9eaf0;
 
+    /* Borders */
     --color-line: #e9ecf2;
     --color-line-strong: #dce1eb;
+    --color-line-subtle: #deded9;
 
+    /* Status */
     --color-success: #54725f;
     --color-success-soft: #edf4ef;
+    --color-success-border: #dce8df;
 
+    /* Accent */
+    --color-accent-gold: #e2b66d;
+    --color-accent-green: #637e70;
+    --color-accent-green-muted: #8a9e91;
+
+    /* Neutral */
     --color-white: #ffffff;
     --color-black: #000000;
+    --color-transparent: transparent;
 
-    /* Typography */
+    /* Alpha colors */
+    --color-white-75: rgb(255 255 255 / 75%);
+    --color-white-86: rgb(255 255 255 / 86%);
+    --color-white-90: rgb(255 255 255 / 90%);
+    --color-white-92: rgb(255 255 255 / 92%);
+    --color-white-94: rgb(255 255 255 / 94%);
+
+    --color-ink-3: rgb(22 28 42 / 3%);
+    --color-ink-38: rgb(25 32 48 / 38%);
+    --color-ink-65: rgb(22 28 42 / 65%);
+
+    --color-border-glass: rgb(255 255 255 / 75%);
+    --color-border-glass-strong: rgb(255 255 255 / 90%);
+    --color-border-footer: rgb(255 255 255 / 12%);
+
+    --color-shadow: rgb(40 48 72 / 7%);
+    --color-shadow-strong: rgb(40 48 72 / 9%);
+    --color-shadow-dark: rgb(40 48 72 / 10%);
+    --color-shadow-primary: rgb(100 124 235 / 18%);
+    --color-shadow-primary-hover: rgb(100 124 235 / 25%);
+    --color-focus-shadow: rgb(0 0 0 / 6%);
+
+    --color-focus: #8796e2;
+    --color-navigation-mobile: #596276;
+
+    /* Hero */
+    --color-hero-note: #8a92a2;
+    --color-hero-gradient-start: #f1f3fb;
+    --color-hero-gradient-middle: #e8ebf5;
+    --color-hero-gradient-end: #f4eee8;
+    --color-visual-index: #8c94a5;
+    --color-hero-bottom: #8991a0;
+    --color-highlight-dot: #9aa8ef;
+
+    /* Product and cart */
+    --color-product-tag: #5d6bc0;
+    --color-cart-feedback: #526e5d;
+    --color-cart-image-background: #f0f1f3;
+
+    /* Catalog */
+    --color-catalog-label: #555555;
+    --color-catalog-input-text: #252525;
+    --color-catalog-muted: #777777;
+    --color-catalog-focus: #777777;
+
+    /* ========================================
+        TYPOGRAPHY
+    ======================================== */
+
     --font-body:
         "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
         "Segoe UI", sans-serif;
 
     --font-display: "Manrope", "DM Sans", sans-serif;
 
+    /* Font sizes */
+    --font-size-2xs: 0.48rem;
     --font-size-xs: 0.65rem;
     --font-size-sm: 0.8rem;
+    --font-size-sm-compact: 0.82rem;
     --font-size-base: 1rem;
     --font-size-lg: 1.25rem;
+    --font-size-xl: 1.55rem;
 
-    --line-height-body: 1.8;
+    /* Additional compact sizes retained for visual consistency */
+    --font-size-tiny: 0.52rem;
+    --font-size-micro: 0.54rem;
+    --font-size-caption: 0.57rem;
+    --font-size-caption-lg: 0.59rem;
+    --font-size-small: 0.61rem;
+    --font-size-small-plus: 0.62rem;
+    --font-size-small-large: 0.67rem;
+    --font-size-label: 0.68rem;
+    --font-size-label-lg: 0.69rem;
+    --font-size-body-sm: 0.7rem;
+    --font-size-body-md: 0.72rem;
+    --font-size-body-lg: 0.74rem;
+    --font-size-body-xl: 0.75rem;
+    --font-size-text-sm: 0.76rem;
+    --font-size-text-md: 0.78rem;
+    --font-size-text-lg: 0.79rem;
+    --font-size-body-regular: 0.84rem;
+    --font-size-body-large: 0.88rem;
+    --font-size-body-xl-plus: 0.9rem;
+    --font-size-heading-sm: 0.91rem;
+    --font-size-heading-md: 0.95rem;
+    --font-size-heading-lg: 1.15rem;
+    --font-size-heading-xl: 1.2rem;
+    --font-size-heading-2xl: 1.4rem;
+    --font-size-heading-3xl: 1.5rem;
+
+    /* Line heights */
+    --line-height-tight: 1.08;
     --line-height-heading: 1.12;
+    --line-height-body: 1.8;
+    --line-height-relaxed: 1.85;
+    --line-height-loose: 1.9;
 
-    /* Layout */
+    /* ========================================
+        LAYOUT
+    ======================================== */
+
     --container-width: 1240px;
     --container-width-mobile: 520px;
+
     --container-gutter: 24px;
     --container-gutter-mobile: 20px;
+    --container-gutter-small: 18px;
 
-    /* Spacing */
+    /* ========================================
+        SPACING
+    ======================================== */
+
     --space-1: 4px;
     --space-2: 8px;
     --space-3: 12px;
     --space-4: 16px;
     --space-5: 20px;
     --space-6: 24px;
+    --space-7: 28px;
     --space-8: 32px;
+    --space-9: 36px;
     --space-10: 40px;
+    --space-11: 44px;
     --space-12: 48px;
+    --space-14: 56px;
     --space-16: 64px;
+    --space-19: 76px;
+    --space-20: 80px;
+    --space-24: 96px;
+    --space-25: 100px;
+    --space-26: 104px;
+    --space-27: 108px;
+    --space-28: 112px;
 
-    /* Borders */
+    /* Section and component spacing */
+    --space-5px: 5px;
+    --space-7px: 7px;
+    --space-9px: 9px;
+    --space-10px: 10px;
+    --space-13px: 13px;
+    --space-14px: 14px;
+    --space-15px: 15px;
+    --space-17px: 17px;
+    --space-18px: 18px;
+    --space-19px: 19px;
+    --space-22px: 22px;
+    --space-23px: 23px;
+    --space-27px: 27px;
+    --space-30px: 30px;
+    --space-35px: 35px;
+    --space-38px: 38px;
+    --space-45px: 45px;
+    --space-48px: 48px;
+    --space-55px: 55px;
+    --space-60px: 60px;
+    --space-65px: 65px;
+    --space-75px: 75px;
+    --space-82px: 82px;
+    --space-100px: 100px;
+    --space-105px: 105px;
+    --space-110px: 110px;
+
+    /* ========================================
+        COMPONENT DIMENSIONS
+    ======================================== */
+
+    --header-height: 82px;
+    --header-height-mobile: 72px;
+    --announcement-height: 34px;
+
+    --button-height: 52px;
+    --button-height-mobile: 49px;
+    --button-height-compact: 43px;
+
+    --input-height: 48px;
+    --input-height-mobile: 46px;
+
+    --icon-size-xs: 17px;
+    --icon-size-sm: 19px;
+    --icon-size-md: 21px;
+    --icon-size-lg: 23px;
+
+    /* Cart dimensions */
+    --cart-panel-width: 440px;
+    --cart-feedback-height: 20px;
+    --cart-close-size: 38px;
+    --cart-item-image-width: 76px;
+    --cart-item-image-height: 92px;
+    --cart-quantity-button-size: 28px;
+    --cart-quantity-min-width: 16px;
+    --cart-item-image-width-small: 64px;
+    --cart-item-image-height-small: 80px;
+
+    /* ========================================
+        BORDERS & RADIUS
+    ======================================== */
+
+    --border-width: 1px;
+
+    --radius-xs: 3px;
     --radius-sm: 5px;
     --radius-md: 8px;
     --radius-lg: 10px;
     --radius-full: 50%;
 
-    /* Effects */
-    --shadow-card: 0 14px 35px rgb(40 48 72 / 7%);
-    --shadow-floating: 0 12px 35px rgb(40 48 72 / 9%);
+    /* ========================================
+        SHADOWS
+    ======================================== */
 
-    --transition-fast: 180ms ease;
-    --transition-normal: 250ms ease;
+    --shadow-card: 0 14px 35px var(--color-shadow);
+    --shadow-floating: 0 12px 35px var(--color-shadow-strong);
+    --shadow-dropdown: 0 12px 24px var(--color-shadow);
+    --shadow-dialog: -12px 0 40px var(--color-shadow-dark);
+
+    --shadow-button: 0 8px 20px var(--color-shadow-primary);
+    --shadow-button-hover: 0 11px 24px var(--color-shadow-primary-hover);
+    --shadow-image: 0 24px 60px rgb(45 53 78 / 13%);
+
+    /* ========================================
+        TRANSITIONS
+    ======================================== */
+
+    --duration-fast: 180ms;
+    --duration-normal: 250ms;
+    --duration-slow: 450ms;
+
+    --ease-standard: ease;
+    --ease-emphasis: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+    --transition-fast: var(--duration-fast) var(--ease-standard);
+    --transition-normal: var(--duration-normal) var(--ease-standard);
 }

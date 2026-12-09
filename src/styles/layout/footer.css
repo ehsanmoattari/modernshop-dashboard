@@ -1,11 +1,11 @@
 .site-footer {
     padding: 65px 0 24px;
-    background: #202638;
-    color: #fff;
+    background: var(--color-ink);
+    color: var(--color-white);
 }
 
 .footer-inner {
-    width: min(100% - 48px, 1240px);
+    width: min(100% - (var(--container-gutter) * 2), var(--container-width));
     margin: 0 auto;
 }
 
@@ -22,19 +22,19 @@
 
 .footer-logo {
     display: inline-block;
-    color: #fff;
+    color: var(--color-white);
 }
 
 .footer-logo .brand-period {
-    color: #8796e2;
+    color: var(--color-focus);
 }
 
 .footer-brand p {
     max-width: 310px;
     margin: 17px 0 0;
-    color: #aab1c1;
-    font-size: 0.84rem;
-    line-height: 1.9;
+    color: var(--color-text-on-dark);
+    font-size: var(--font-size-body-regular);
+    line-height: var(--line-height-loose);
 }
 
 .footer-links {
@@ -52,20 +52,20 @@
 
 .footer-column h3 {
     margin: 0 0 5px;
-    color: #fff;
+    color: var(--color-white);
     font-family: var(--font-display);
-    font-size: 0.82rem;
+    font-size: var(--font-size-sm-compact);
     font-weight: 700;
 }
 
 .footer-column a {
-    color: #aab1c1;
-    font-size: 0.76rem;
-    transition: color 180ms ease;
+    color: var(--color-text-on-dark);
+    font-size: var(--font-size-text-sm);
+    transition: color var(--transition-fast);
 }
 
 .footer-column a:hover {
-    color: #fff;
+    color: var(--color-white);
 }
 
 .footer-bottom {
@@ -73,10 +73,10 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
-    border-top: 1px solid rgb(255 255 255 / 12%);
-    color: #929bad;
-    font-size: 0.68rem;
+    gap: var(--space-5);
+    border-top: var(--border-width) solid var(--color-border-footer);
+    color: var(--color-footer-muted);
+    font-size: var(--font-size-label);
 }
 
 .footer-bottom p {
@@ -89,7 +89,10 @@
     }
 
     .footer-inner {
-        width: min(100% - 40px, 520px);
+        width: min(
+            100% - (var(--container-gutter-mobile) * 2),
+            var(--container-width-mobile)
+        );
     }
 
     .footer-main {
@@ -108,8 +111,8 @@
         min-height: 65px;
         flex-wrap: wrap;
         justify-content: space-between;
-        gap: 8px;
-        font-size: 0.62rem;
+        gap: var(--space-2);
+        font-size: var(--font-size-small-plus);
     }
 }
 

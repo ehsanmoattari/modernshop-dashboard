@@ -1,13 +1,13 @@
 .clear-filters-button {
     border: none;
-    background: transparent;
+    background: var(--color-transparent);
     color: inherit;
     text-decoration: underline;
     cursor: pointer;
     font: inherit;
-    padding: 8px 0;
-    font-size: 0.82rem;
-    margin-bottom: 20px;
+    padding: var(--space-2) 0;
+    font-size: var(--font-size-sm-compact);
+    margin-bottom: var(--space-5);
 }
 
 .clear-filters-button:hover {
@@ -24,10 +24,10 @@
         minmax(220px, 1.5fr)
         minmax(160px, 1fr)
         minmax(170px, 1fr);
-    gap: 20px;
+    gap: var(--space-5);
     align-items: end;
-    margin-bottom: 12px;
-    margin-top: 28px;
+    margin-bottom: var(--space-3);
+    margin-top: var(--space-7);
 }
 
 .catalog-search,
@@ -39,45 +39,45 @@
 }
 
 .catalog-toolbar label {
-    font-size: 0.78rem;
+    font-size: var(--font-size-text-md);
     font-weight: 600;
-    color: #555;
+    color: var(--color-catalog-label);
 }
 
 .catalog-toolbar input,
 .catalog-toolbar select {
     width: 100%;
-    min-height: 48px;
+    min-height: var(--input-height);
     padding: 0 14px;
-    border: 1px solid #deded9;
-    border-radius: 8px;
-    background: #fff;
-    color: #252525;
+    border: var(--border-width) solid var(--color-line-subtle);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    color: var(--color-catalog-input-text);
     font: inherit;
-    font-size: 0.88rem;
+    font-size: var(--font-size-body-large);
     outline: none;
     transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
+        border-color var(--duration-fast),
+        box-shadow var(--duration-fast);
 }
 
 .catalog-toolbar input:focus,
 .catalog-toolbar select:focus {
-    border-color: #777;
-    box-shadow: 0 0 0 3px rgb(0 0 0 / 6%);
+    border-color: var(--color-catalog-focus);
+    box-shadow: 0 0 0 3px var(--color-focus-shadow);
 }
 
 .catalog-results {
     margin: 18px 0 22px;
-    color: #777;
-    font-size: 0.82rem;
+    color: var(--color-catalog-muted);
+    font-size: var(--font-size-sm-compact);
 }
 
 .catalog-status-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 16px;
+    gap: var(--space-4);
     margin: 18px 0 22px;
 }
 
@@ -93,19 +93,19 @@
     .catalog-toolbar {
         grid-template-columns: 1fr;
         gap: 14px;
-        margin-top: 20px;
+        margin-top: var(--space-5);
     }
 
     .catalog-toolbar input,
     .catalog-toolbar select {
-        min-height: 46px;
+        min-height: var(--input-height-mobile);
     }
 
     .catalog-results {
-        margin: 16px 0;
+        margin: var(--space-4) 0;
     }
 
     .catalog-status-row {
-        margin: 16px 0;
+        margin: var(--space-4) 0;
     }
 }
