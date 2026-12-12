@@ -24,3 +24,14 @@ button,
 a {
     -webkit-tap-highlight-color: transparent;
 }
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    color: inherit;
+}

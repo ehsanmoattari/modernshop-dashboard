@@ -1,5 +1,6 @@
+
 .site-footer {
-    padding: 65px 0 24px;
+    padding: var(--space-16) 0 var(--space-6);
     background: var(--color-ink);
     color: var(--color-white);
 }
@@ -12,8 +13,8 @@
 .footer-main {
     display: flex;
     justify-content: space-between;
-    gap: 60px;
-    padding-bottom: 55px;
+    gap: var(--space-16);
+    padding-bottom: var(--space-12);
 }
 
 .footer-brand {
@@ -31,36 +32,36 @@
 
 .footer-brand p {
     max-width: 310px;
-    margin: 17px 0 0;
+    margin: var(--space-4) 0 0;
     color: var(--color-text-on-dark);
-    font-size: var(--font-size-body-regular);
-    line-height: var(--line-height-loose);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
 }
 
 .footer-links {
     display: flex;
     gap: clamp(55px, 9vw, 120px);
-    padding-right: 35px;
+    padding-right: var(--space-8);
 }
 
 .footer-column {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 13px;
+    gap: var(--space-3);
 }
 
 .footer-column h3 {
-    margin: 0 0 5px;
+    margin: 0 0 var(--space-1);
     color: var(--color-white);
     font-family: var(--font-display);
-    font-size: var(--font-size-sm-compact);
+    font-size: var(--font-size-sm);
     font-weight: 700;
 }
 
 .footer-column a {
     color: var(--color-text-on-dark);
-    font-size: var(--font-size-text-sm);
+    font-size: var(--font-size-sm);
     transition: color var(--transition-fast);
 }
 
@@ -75,8 +76,8 @@
     justify-content: space-between;
     gap: var(--space-5);
     border-top: var(--border-width) solid var(--color-border-footer);
-    color: var(--color-footer-muted);
-    font-size: var(--font-size-label);
+    color: var(--color-text-subtle);
+    font-size: var(--font-size-xs);
 }
 
 .footer-bottom p {
@@ -97,13 +98,13 @@
 
     .footer-main {
         flex-direction: column;
-        gap: 38px;
-        padding-bottom: 38px;
+        gap: var(--space-10);
+        padding-bottom: var(--space-10);
     }
 
     .footer-links {
         justify-content: flex-start;
-        gap: 75px;
+        gap: var(--space-20);
         padding-right: 0;
     }
 
@@ -112,12 +113,12 @@
         flex-wrap: wrap;
         justify-content: space-between;
         gap: var(--space-2);
-        font-size: var(--font-size-small-plus);
+        font-size: var(--font-size-xs);
     }
 }
 
 @media (max-width: 380px) {
     .footer-links {
-        gap: 45px;
+        gap: var(--space-12);
     }
 }

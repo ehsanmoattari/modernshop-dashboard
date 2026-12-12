@@ -1,47 +1,43 @@
 
 :root {
     /* ========================================
-        COLORS
+       COLORS
     ======================================== */
 
     /* Brand */
     --color-primary: #647ceb;
     --color-primary-hover: #536bdc;
+    --color-primary-dark: #596fd5;
     --color-primary-soft: #edf0ff;
     --color-primary-tint: #b9c5ff;
     --color-primary-muted: #6878ca;
-    --color-primary-dark: #596fd5;
 
     /* Text */
     --color-ink: #202638;
     --color-text: #424d62;
     --color-text-soft: #535d70;
-    --color-muted: #778094;
-    --color-muted-light: #9299a8;
+    --color-text-muted: #778094;
+    --color-text-subtle: #9299a8;
     --color-text-on-dark: #aab1c1;
-    --color-nav-muted: #747d90;
-    --color-navigation-mobile: #596276;
-    --color-footer-muted: #929bad;
 
     /* Surfaces */
     --color-background: #fbfcfe;
     --color-surface: #ffffff;
     --color-surface-soft: #f3f5fa;
     --color-surface-overlay: #e9eaf0;
-
-    /* Header */
-    --color-header-background: rgb(251 252 254 / 94%);
-    --color-header-border: rgb(233 236 242 / 80%);
+    --color-surface-input: #ffffff;
 
     /* Borders */
-    --color-line: #e9ecf2;
-    --color-line-strong: #dce1eb;
-    --color-line-subtle: #deded9;
+    --color-border: #e9ecf2;
+    --color-border-strong: #dce1eb;
+    --color-border-subtle: #deded9;
     --color-border-glass: rgb(255 255 255 / 75%);
     --color-border-glass-strong: rgb(255 255 255 / 90%);
     --color-border-footer: rgb(255 255 255 / 12%);
 
-    /* Status */
+    /* States */
+    --color-focus: #8796e2;
+    --color-focus-shadow: rgb(0 0 0 / 6%);
     --color-success: #54725f;
     --color-success-soft: #edf4ef;
     --color-success-border: #dce8df;
@@ -50,53 +46,34 @@
     --color-accent-gold: #e2b66d;
     --color-accent-green: #637e70;
 
-    /* Hero */
+    /* Component colors */
+    --color-header-background: rgb(251 252 254 / 94%);
+    --color-header-border: rgb(233 236 242 / 80%);
     --color-hero-note: #8a92a2;
     --color-hero-gradient-start: #f1f3fb;
     --color-hero-gradient-middle: #e8ebf5;
     --color-hero-gradient-end: #f4eee8;
-    --color-visual-index: #8c94a5;
     --color-hero-bottom: #8991a0;
+    --color-visual-index: #8c94a5;
     --color-highlight-dot: #9aa8ef;
-
-    /* Product and cart */
     --color-product-tag: #5d6bc0;
     --color-cart-feedback: #526e5d;
     --color-cart-image-background: #f0f1f3;
-
-    /* Catalog */
     --color-catalog-label: #555555;
     --color-catalog-input-text: #252525;
-    --color-catalog-muted: #777777;
-    --color-catalog-focus: #777777;
 
-    /* Neutral and alpha colors */
+    /* Alpha and utility colors */
     --color-white: #ffffff;
     --color-transparent: transparent;
-
-    --color-white-75: rgb(255 255 255 / 75%);
     --color-white-86: rgb(255 255 255 / 86%);
     --color-white-92: rgb(255 255 255 / 92%);
     --color-white-94: rgb(255 255 255 / 94%);
-
     --color-ink-3: rgb(22 28 42 / 3%);
     --color-ink-38: rgb(25 32 48 / 38%);
     --color-ink-65: rgb(22 28 42 / 65%);
 
-    /* Shadows */
-    --color-shadow: rgb(40 48 72 / 7%);
-    --color-shadow-strong: rgb(40 48 72 / 9%);
-    --color-shadow-dark: rgb(40 48 72 / 10%);
-    --color-shadow-primary: rgb(100 124 235 / 18%);
-    --color-shadow-primary-hover: rgb(100 124 235 / 25%);
-    --color-shadow-image: rgb(45 53 78 / 13%);
-    --color-focus-shadow: rgb(0 0 0 / 6%);
-
-    /* Focus */
-    --color-focus: #8796e2;
-
     /* ========================================
-        TYPOGRAPHY
+       TYPOGRAPHY
     ======================================== */
 
     --font-body:
@@ -110,43 +87,24 @@
 
     --font-display: "Manrope", "DM Sans", sans-serif;
 
-    /* Font sizes */
-    --font-size-xs: 0.65rem;
-    --font-size-sm: 0.8rem;
-    --font-size-sm-compact: 0.82rem;
-    --font-size-base: 1rem;
-    --font-size-lg: 1.25rem;
-    --font-size-xl: 1.55rem;
-
-    --font-size-tiny: 0.52rem;
-    --font-size-micro: 0.54rem;
-    --font-size-caption: 0.57rem;
-    --font-size-caption-lg: 0.59rem;
-    --font-size-small-plus: 0.62rem;
-    --font-size-label: 0.68rem;
-    --font-size-label-lg: 0.69rem;
-    --font-size-body-sm: 0.7rem;
-    --font-size-body-md: 0.72rem;
-    --font-size-body-lg: 0.74rem;
-    --font-size-text-sm: 0.76rem;
-    --font-size-text-md: 0.78rem;
-    --font-size-text-lg: 0.79rem;
-    --font-size-body-regular: 0.84rem;
-    --font-size-body-large: 0.88rem;
-    --font-size-body-xl-plus: 0.9rem;
-    --font-size-heading-sm: 0.91rem;
-    --font-size-heading-md: 0.95rem;
-    --font-size-heading-2xl: 1.4rem;
+    /* Type scale */
+    --font-size-xs: 0.6875rem;   /* 11px */
+    --font-size-sm: 0.75rem;     /* 12px */
+    --font-size-md: 0.8125rem;   /* 13px */
+    --font-size-base: 0.875rem;  /* 14px */
+    --font-size-lg: 1rem;        /* 16px */
+    --font-size-xl: 1.25rem;     /* 20px */
+    --font-size-2xl: 1.5rem;     /* 24px */
+    --font-size-3xl: 2rem;       /* 32px */
 
     /* Line heights */
-    --line-height-tight: 1.08;
-    --line-height-heading: 1.12;
+    --line-height-tight: 1.1;
+    --line-height-heading: 1.2;
     --line-height-body: 1.8;
     --line-height-relaxed: 1.85;
-    --line-height-loose: 1.9;
 
     /* ========================================
-        LAYOUT
+       LAYOUT
     ======================================== */
 
     --container-width: 1240px;
@@ -157,7 +115,8 @@
     --container-gutter-small: 18px;
 
     /* ========================================
-        SPACING
+       SPACING
+       4px base scale
     ======================================== */
 
     --space-1: 4px;
@@ -166,17 +125,16 @@
     --space-4: 16px;
     --space-5: 20px;
     --space-6: 24px;
-    --space-7: 28px;
-    --space-9: 36px;
+    --space-8: 32px;
     --space-10: 40px;
     --space-12: 48px;
-    --space-19: 76px;
+    --space-16: 64px;
     --space-20: 80px;
-    --space-27: 108px;
+    --space-24: 96px;
     --space-28: 112px;
 
     /* ========================================
-        COMPONENT DIMENSIONS
+       COMPONENT DIMENSIONS
     ======================================== */
 
     /* Header */
@@ -210,7 +168,7 @@
     --cart-item-image-height-small: 80px;
 
     /* ========================================
-        BORDERS AND RADIUS
+       BORDERS AND RADIUS
     ======================================== */
 
     --border-width: 1px;
@@ -221,29 +179,31 @@
     --radius-lg: 10px;
     --radius-full: 50%;
 
-    /* Component-specific radius */
-    --radius-button: 7px;
-    --radius-card: 9px;
-    --radius-menu-toggle: 6px;
-
     /* ========================================
-        SHADOWS
+       SHADOWS
     ======================================== */
+
+    --color-shadow: rgb(40 48 72 / 7%);
+    --color-shadow-strong: rgb(40 48 72 / 9%);
+    --color-shadow-dark: rgb(40 48 72 / 10%);
+    --color-shadow-primary: rgb(100 124 235 / 18%);
+    --color-shadow-primary-hover: rgb(100 124 235 / 25%);
+    --color-shadow-image: rgb(45 53 78 / 13%);
 
     --shadow-card: 0 14px 35px var(--color-shadow);
     --shadow-floating: 0 12px 35px var(--color-shadow-strong);
     --shadow-dropdown: 0 12px 24px var(--color-shadow);
     --shadow-dialog: -12px 0 40px var(--color-shadow-dark);
-
     --shadow-button: 0 8px 20px var(--color-shadow-primary);
     --shadow-button-hover: 0 11px 24px var(--color-shadow-primary-hover);
     --shadow-image: 0 24px 60px var(--color-shadow-image);
 
     /* ========================================
-        TRANSITIONS
+       MOTION
     ======================================== */
 
     --duration-fast: 180ms;
+    --duration-normal: 250ms;
     --duration-slow: 450ms;
     --duration-image-hover: 500ms;
 

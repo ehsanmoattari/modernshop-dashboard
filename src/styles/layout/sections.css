@@ -1,10 +1,11 @@
+
 .section-shell {
     width: min(100% - (var(--container-gutter) * 2), var(--container-width));
     margin: 0 auto;
 }
 
 .categories-section {
-    padding-top: var(--space-27);
+    padding-top: var(--space-28);
     padding-bottom: var(--space-28);
 }
 
@@ -13,11 +14,11 @@
     align-items: end;
     justify-content: space-between;
     gap: var(--space-10);
-    margin-bottom: var(--space-9);
+    margin-bottom: var(--space-10);
 }
 
 .section-heading .eyebrow {
-    margin-bottom: 17px;
+    margin-bottom: var(--space-4);
 }
 
 .section-heading h2 {
@@ -36,16 +37,16 @@
 
 .section-intro {
     max-width: 315px;
-    margin: 0 0 5px;
-    color: var(--color-muted);
-    font-size: var(--font-size-body-large);
+    margin: 0 0 var(--space-1);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-base);
     line-height: var(--line-height-body);
 }
 
 .category-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 17px;
+    gap: var(--space-4);
 }
 
 .category-card {
@@ -54,7 +55,7 @@
     overflow: hidden;
     display: block;
     isolation: isolate;
-    border-radius: var(--radius-card);
+    border-radius: var(--radius-md);
     background: var(--color-surface-overlay);
 }
 
@@ -85,9 +86,9 @@
 
 .category-content {
     position: absolute;
-    right: 22px;
-    bottom: 23px;
-    left: 22px;
+    right: var(--space-6);
+    bottom: var(--space-6);
+    left: var(--space-6);
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -95,9 +96,9 @@
 }
 
 .category-content small {
-    margin-bottom: 9px;
-    color: var(--color-white-75);
-    font-size: var(--font-size-caption-lg);
+    margin-bottom: var(--space-2);
+    color: var(--color-border-glass);
+    font-size: var(--font-size-xs);
     font-weight: 600;
     letter-spacing: 0.13em;
 }
@@ -110,14 +111,14 @@
 }
 
 .category-content > span {
-    margin-top: 13px;
-    font-size: var(--font-size-label-lg);
+    margin-top: var(--space-3);
+    font-size: var(--font-size-sm);
     font-weight: 600;
     color: var(--color-white-86);
 }
 
 .category-content > span span {
-    padding-left: 5px;
+    padding-left: var(--space-1);
 }
 
 .featured-section {
@@ -126,13 +127,13 @@
 }
 
 .featured-heading {
-    margin-bottom: 38px;
+    margin-bottom: var(--space-10);
 }
 
 .product-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 19px;
+    gap: var(--space-5);
 }
 
 .benefits-section {
@@ -147,7 +148,7 @@
 
 .benefits-heading .eyebrow {
     justify-content: center;
-    margin-bottom: 17px;
+    margin-bottom: var(--space-4);
 }
 
 .benefits-heading h2 {
@@ -165,13 +166,13 @@
 .benefits-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    gap: var(--space-5);
 }
 
 .benefit-card {
-    padding: 35px 28px;
-    border: var(--border-width) solid var(--color-line);
-    border-radius: var(--radius-card);
+    padding: var(--space-8) var(--space-6);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-md);
     background: var(--color-surface);
     text-align: center;
     transition:
@@ -189,7 +190,7 @@
     height: 52px;
     display: grid;
     place-items: center;
-    margin: 0 auto 22px;
+    margin: 0 auto var(--space-5);
     border-radius: var(--radius-full);
     background: var(--color-primary-soft);
     color: var(--color-primary);
@@ -216,8 +217,8 @@
 .benefit-card p {
     max-width: 270px;
     margin: var(--space-3) auto 0;
-    color: var(--color-muted);
-    font-size: var(--font-size-sm-compact);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
     line-height: var(--line-height-body);
 }
 
@@ -241,13 +242,13 @@
     }
 
     .categories-section {
-        padding-top: var(--space-19);
+        padding-top: var(--space-20);
         padding-bottom: var(--space-20);
     }
 
     .section-heading {
         display: block;
-        margin-bottom: 27px;
+        margin-bottom: var(--space-6);
     }
 
     .section-heading h2 {
@@ -256,13 +257,13 @@
 
     .section-intro {
         max-width: 390px;
-        margin-top: 15px;
-        font-size: var(--font-size-sm-compact);
+        margin-top: var(--space-4);
+        font-size: var(--font-size-sm);
     }
 
     .category-grid,
     .product-grid {
-        gap: 13px;
+        gap: var(--space-3);
     }
 
     .category-card {
@@ -270,9 +271,9 @@
     }
 
     .category-content {
-        right: 14px;
-        bottom: 16px;
-        left: 14px;
+        right: var(--space-3);
+        bottom: var(--space-4);
+        left: var(--space-3);
     }
 
     .category-content strong {
@@ -280,33 +281,33 @@
     }
 
     .category-content small {
-        font-size: var(--font-size-tiny);
+        font-size: var(--font-size-xs);
     }
 
     .category-content > span {
-        margin-top: 9px;
-        font-size: var(--font-size-small-plus);
+        margin-top: var(--space-2);
+        font-size: var(--font-size-sm);
     }
 
     .featured-section {
-        padding: 76px 0 82px;
+        padding: var(--space-20) 0;
     }
 
     .benefits-section {
-        padding: 76px 0 82px;
+        padding: var(--space-20) 0;
     }
 
     .benefits-heading {
-        margin-bottom: 30px;
+        margin-bottom: var(--space-8);
     }
 
     .benefits-grid {
         grid-template-columns: 1fr;
-        gap: 14px;
+        gap: var(--space-3);
     }
 
     .benefit-card {
-        padding: 27px 22px;
+        padding: var(--space-6) var(--space-5);
     }
 }
 

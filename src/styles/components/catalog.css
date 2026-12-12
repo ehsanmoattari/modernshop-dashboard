@@ -1,3 +1,4 @@
+
 .clear-filters-button {
     border: none;
     background: var(--color-transparent);
@@ -6,7 +7,7 @@
     cursor: pointer;
     font: inherit;
     padding: var(--space-2) 0;
-    font-size: var(--font-size-sm-compact);
+    font-size: var(--font-size-sm);
     margin-bottom: var(--space-5);
 }
 
@@ -15,7 +16,7 @@
 }
 
 .product-grid.is-empty {
-    min-height: 80px;
+    min-height: var(--space-20);
 }
 
 .catalog-toolbar {
@@ -27,7 +28,7 @@
     gap: var(--space-5);
     align-items: end;
     margin-bottom: var(--space-3);
-    margin-top: var(--space-7);
+    margin-top: var(--space-6);
 }
 
 .catalog-search,
@@ -35,26 +36,26 @@
 .catalog-sort {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: var(--space-2);
 }
 
 .catalog-toolbar label {
-    font-size: var(--font-size-text-md);
+    font-size: var(--font-size-md);
     font-weight: 600;
-    color: var(--color-catalog-label);
+    color: var(--color-text);
 }
 
 .catalog-toolbar input,
 .catalog-toolbar select {
     width: 100%;
     min-height: var(--input-height);
-    padding: 0 14px;
-    border: var(--border-width) solid var(--color-line-subtle);
+    padding: 0 var(--space-3);
+    border: var(--border-width) solid var(--color-border-subtle);
     border-radius: var(--radius-md);
-    background: var(--color-surface);
-    color: var(--color-catalog-input-text);
+    background: var(--color-surface-input);
+    color: var(--color-ink);
     font: inherit;
-    font-size: var(--font-size-body-large);
+    font-size: var(--font-size-base);
     outline: none;
     transition:
         border-color var(--duration-fast),
@@ -63,14 +64,14 @@
 
 .catalog-toolbar input:focus,
 .catalog-toolbar select:focus {
-    border-color: var(--color-catalog-focus);
+    border-color: var(--color-focus);
     box-shadow: 0 0 0 3px var(--color-focus-shadow);
 }
 
 .catalog-results {
-    margin: 18px 0 22px;
-    color: var(--color-catalog-muted);
-    font-size: var(--font-size-sm-compact);
+    margin: var(--space-4) 0 var(--space-5);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
 }
 
 .catalog-status-row {
@@ -78,7 +79,7 @@
     justify-content: space-between;
     align-items: center;
     gap: var(--space-4);
-    margin: 18px 0 22px;
+    margin: var(--space-4) 0 var(--space-5);
 }
 
 .catalog-status-row .catalog-results {
@@ -92,7 +93,7 @@
 @media (max-width: 680px) {
     .catalog-toolbar {
         grid-template-columns: 1fr;
-        gap: 14px;
+        gap: var(--space-3);
         margin-top: var(--space-5);
     }
 
