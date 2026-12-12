@@ -24,8 +24,8 @@
 .site-header {
     position: relative;
     z-index: 2;
-    background: var(--color-white-94);
-    border-bottom: var(--border-width) solid var(--color-line);
+    background: var(--color-header-background);
+    border-bottom: var(--border-width) solid var(--color-header-border);
 }
 
 .header-inner {

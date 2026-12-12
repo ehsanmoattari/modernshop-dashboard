@@ -85,7 +85,7 @@
 
 @media (max-width: 680px) {
     .site-footer {
-        padding-top: 48px;
+        padding-top: var(--space-12);
     }
 
     .footer-inner {

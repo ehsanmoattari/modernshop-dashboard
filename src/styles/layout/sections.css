@@ -54,7 +54,7 @@
     overflow: hidden;
     display: block;
     isolation: isolate;
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-card);
     background: var(--color-surface-overlay);
 }
 
@@ -65,7 +65,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform var(--duration-slow) var(--ease-emphasis);
+    transition: transform var(--duration-image-hover) var(--ease-emphasis);
 }
 
 .category-card:hover img {
@@ -171,7 +171,7 @@
 .benefit-card {
     padding: 35px 28px;
     border: var(--border-width) solid var(--color-line);
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-card);
     background: var(--color-surface);
     text-align: center;
     transition:
